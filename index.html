@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbeff1">
 <title>Loops & Knots</title>
 <meta name="claude:search" content="An elegant online boutique for a handmade crochet brand, with a white and deep wine design, serif headings and large product photos. Visitors browse scrunchies, bouquets, headbands, charms and baby sets, search, sort, save favourites, open a quick view and send their cart as a WhatsApp order. It resembles a premium fashion e-commerce storefront.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf9,#141012);--alt:light-dark(#f3eeec,#1d171a);--card:light-dark(#ffffff,#1f191c);--ink:light-dark(#1f1a1b,#f3ecec);--mute:light-dark(#6f6467,#b3a6a9);--wine:light-dark(#7a1f33,#d9788c);--wineb:#7a1f33;--line:light-dark(#e7dfdc,#33292d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#fffdfc,#fffdfc);--alt:light-dark(#f8f0f1,#f8f0f1);--blush:#fbeff1;--card:light-dark(#ffffff,#1f191c);--ink:light-dark(#1f1a1b,#f3ecec);--mute:light-dark(#6f6467,#b3a6a9);--wine:light-dark(#7a1f33,#d9788c);--wineb:#7a1f33;--line:light-dark(#e7dfdc,#33292d)}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0}
@@ -29,7 +30,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 <body>
 
 <style>
-.ann{background:var(--wineb);color:#fff;text-align:center;font-size:13px;letter-spacing:.04em;padding:9px 16px}
+.ann{background:var(--blush);color:var(--wine);text-align:center;font-size:13px;letter-spacing:.04em;padding:9px 16px}
 nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
 nav.sc{border-color:var(--line)}
 nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px;gap:16px}
@@ -47,6 +48,7 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;hei
 </style>
 <div class="ann">Free gift wrapping on every order · Delivery across Pakistan</div>
 <nav id="nav"><div class="wrap">
+  <button class="mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
   <div class="nl"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#contact">Contact</a></div>
   <a class="brand" href="#top"><img src="logo-mark.png" alt=""><span>Loops & Knots</span></a>
   <div class="ic">
@@ -54,9 +56,11 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;hei
     <button id="wishBtn" aria-label="Saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><i id="wishN"></i></button>
     <button id="cartBtn" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><i id="cartN"></i></button>
   </div>
-</div></nav>
+</div>
+<div class="mnav" id="mnav"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#how">How to order</a><a href="#contact">Contact</a></div></nav>
 
 <style>
+.hero{background:linear-gradient(180deg,var(--blush),var(--bg) 75%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,70px);align-items:center;min-height:min(720px,88vh);padding-block:50px}
 .eb{font-size:14px;letter-spacing:.08em;color:var(--wine);margin-bottom:22px;display:flex;align-items:center;gap:12px}
 .eb::before{content:"";width:34px;height:1px;background:currentColor}
@@ -159,14 +163,14 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;hei
 </div></section>
 
 <style>
-#story{background:var(--wineb);color:#fff}
+#story{background:var(--blush);color:var(--ink)}
 #story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:center;padding-block:90px}
 #story img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 #story h2{font-size:clamp(38px,5vw,58px)}
-#story p{opacity:.85;font-size:17px;max-width:46ch}
-#story .eb{color:#f3c9d2}
-.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;border-top:1px solid rgba(255,255,255,.25);padding-top:24px}
-.pts b{display:block;font:500 22px/1.2 "Cormorant Garamond",serif}.pts span{font-size:14px;opacity:.8}
+#story p{color:var(--mute);font-size:17px;max-width:46ch}
+#story .eb{color:var(--wine)}#story img{border-radius:2px;box-shadow:0 30px 60px -30px rgba(122,31,51,.4)}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
+.pts b{display:block;font:500 22px/1.2 "Cormorant Garamond",serif;color:var(--wine)}.pts span{font-size:14px;color:var(--mute)}
 @media(max-width:860px){#story .wrap{grid-template-columns:minmax(0,1fr)}.pts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="story"><div class="wrap">
@@ -194,7 +198,7 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;hei
 </div></section>
 
 <style>
-#custom{background:var(--alt);padding:90px 0;text-align:center}
+#custom{background:var(--bg);padding:90px 0;text-align:center}
 #custom p{color:var(--mute);max-width:52ch;margin:16px auto 30px;font-size:17px}
 </style>
 <section id="custom"><div class="wrap rv">
@@ -281,7 +285,68 @@ footer .s{font:400 30px/1 Allura,cursive;color:var(--wine)}
 </aside>
 <div class="md" id="md" role="dialog" aria-modal="true" aria-label="Product details"><div class="mb" id="mb"></div></div>
 <div class="toast" id="toast"></div>
+<button class="fbag" id="fbag" aria-label="Open bag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span id="fbagT">View bag</span></button>
 
+<style>
+.mbtn{display:none;width:44px;height:44px;border:0;background:none;place-items:center;margin-left:-10px}
+.mnav{display:none}
+.fbag{display:none}
+@media(max-width:860px){
+ nav .wrap{grid-template-columns:auto 1fr auto;height:64px;gap:4px}
+ .mbtn{display:grid}
+ .brand{justify-content:center}.brand img{width:34px;height:34px}.brand span{font-size:28px}
+ .ic{grid-column:auto;gap:0}.ic button{width:40px;height:40px}#srchBtn{display:none}
+ .mnav{display:grid;max-height:0;overflow:hidden;transition:max-height .4s ease;background:var(--bg)}
+ .mnav.on{max-height:320px;border-top:1px solid var(--line)}
+ .mnav a{padding:14px clamp(18px,4vw,40px);text-decoration:none;font:500 22px/1.2 "Cormorant Garamond",serif;border-bottom:1px solid var(--line)}
+}
+@media(max-width:640px){
+ .ann{font-size:12px;padding:7px 12px}
+ .hero .wrap{padding-block:22px 46px;gap:26px}
+ .col{aspect-ratio:1/.95}
+ .tagc{left:30%;bottom:4%;padding:10px 12px;font-size:12px}.tagc b{font-size:18px}
+ .hero h1{font-size:42px}
+ .hero p{font-size:16px;margin:16px 0 24px}
+ .hcta{flex-direction:column;align-items:stretch;gap:14px;text-align:center}.hcta .lk{align-self:center}
+ .mq{padding:12px 0}.mq div{font-size:20px;gap:30px}.mq span::after{margin-left:30px}
+ h2{font-size:34px}
+ #collections{padding:56px 0 20px}#shop{padding:50px 0 60px}
+ .sh{margin-bottom:22px}
+ .cats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*clamp(18px,4vw,40px));padding:0 clamp(18px,4vw,40px) 6px;scrollbar-width:none}
+ .cats::-webkit-scrollbar{display:none}
+ .cat{flex:0 0 40%;scroll-snap-align:start;border-radius:14px}
+ .cat span{font-size:20px;padding:30px 12px 12px}
+ .tb{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;border:0;padding:0;margin-bottom:24px}
+ .srch{grid-column:1/-1;order:-1;background:var(--alt);border:0;border-radius:999px;padding:0 16px;min-height:46px}
+ .chips{margin-left:-14px}
+ .tb select{justify-self:start}
+ .tb select{border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:14px;background:var(--bg)}
+ .cnt{margin:-8px 0 16px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+ .ph{border-radius:12px}
+ .bd{top:8px;left:8px;font-size:11px;padding:2px 7px}
+ .hrt{top:6px;right:6px;width:34px;height:34px}.hrt svg{width:16px}
+ .qa{inset:auto 8px 8px auto;display:block}
+ .qa button:last-child{width:38px;height:38px;min-height:0;padding:0;border-radius:50%;font-size:0;box-shadow:0 6px 14px -4px rgba(0,0,0,.35)}
+ .qa button:last-child::after{content:"+";font-size:24px;font-weight:300;line-height:38px}
+ .pi{flex-direction:column;gap:2px;margin-top:10px}
+ .pi h3{font-size:18px;line-height:1.15}
+ .pi small{margin-top:2px;font-size:12px}
+ .pi b{color:var(--wine);font-weight:500;font-size:15px}
+ #story .wrap,#how,#custom,#contact{padding-block:56px}
+ #story img{aspect-ratio:1}
+ .md{place-items:end stretch;padding:0}
+ .mb{max-height:92vh;border-radius:20px 20px 0 0;transform:translateY(100%)}
+ .md.on .mb{transform:none}
+ .mi{aspect-ratio:1.1}
+ .mt{padding:22px 20px 28px}.mt h3{font-size:30px}
+ .mrow .btn{min-width:0}
+ .fbag{position:fixed;left:16px;right:16px;bottom:16px;z-index:35;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border:0;border-radius:999px;background:var(--wineb);color:#fff;font-size:15px;box-shadow:0 14px 30px -10px rgba(122,31,51,.6);transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+ .fbag.on{transform:none}
+ .toast{bottom:84px}
+ footer{padding-bottom:90px}
+}
+</style>
 <script>
 {
 const PHONE='923073620815';
@@ -455,7 +520,7 @@ function bag(){
   return `<div class="it"><div class="t">${pic(p)}</div><div><h4>${p.n}</h4><small>${rs(p.p)}</small><br><div class="stp"><button data-id="${id}" data-d="-1" aria-label="Less">−</button><span>${n}</span><button data-id="${id}" data-d="1" aria-label="More">+</button></div></div><button class="rm" data-rm="${id}">Remove</button></div>`}).join(''):'<p class="empty">Your bag is empty.</p>';
  $('#total').textContent=rs(total);counts();link(total);
 }
-function counts(){const c=Object.values(cart).reduce((a,b)=>a+b,0);$('#cartN').textContent=c||'';$('#wishN').textContent=wish.length||''}
+function counts(){const c=Object.values(cart).reduce((a,b)=>a+b,0);const tot=Object.keys(cart).reduce((t,id)=>t+cart[id]*(products.find(p=>p.id===id)||{p:0}).p,0);$('#fbag').classList.toggle('on',c>0);$('#fbagT').textContent=`View bag · ${c} item${c>1?'s':''} · ${rs(tot)}`;$('#cartN').textContent=c||'';$('#wishN').textContent=wish.length||''}
 function link(total){
  const ids=Object.keys(cart);if(total==null)total=ids.reduce((s,id)=>s+cart[id]*products.find(p=>p.id===id).p,0);
  let msg='Hi Loops & Knots! I would like to order:\n'+ids.map(id=>{const p=products.find(x=>x.id===id);return `• ${p.n} × ${cart[id]} = ${rs(p.p*cart[id])}`}).join('\n')+`\nSubtotal: ${rs(total)}`;
@@ -470,7 +535,9 @@ let openEl=null;
 function open(id){openEl=$('#'+id);openEl.classList.add('on');$('#ov').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>openEl.querySelector('.x')?.focus(),50)}
 function close(){if(openEl)openEl.classList.remove('on');$('#ov').classList.remove('on');document.body.style.overflow='';openEl=null}
 function openCart(){open('dr')}
-$('#cartBtn').addEventListener('click',openCart);
+$('#cartBtn').addEventListener('click',openCart);$('#fbag').addEventListener('click',openCart);
+$('#menuBtn').addEventListener('click',()=>{const on=$('#mnav').classList.toggle('on');$('#menuBtn').setAttribute('aria-expanded',on)});
+$('#mnav').addEventListener('click',e=>{if(e.target.closest('a')){$('#mnav').classList.remove('on');$('#menuBtn').setAttribute('aria-expanded',false)}});
 $('#ov').addEventListener('click',close);
 document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
