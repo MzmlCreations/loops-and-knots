@@ -1,11 +1,25 @@
 <?php
 /* Loops & Knots — product admin portal */
 declare(strict_types=1);
-session_name('lkadmin');
-session_set_cookie_params(['httponly' => true, 'samesite' => 'Strict', 'secure' => !empty($_SERVER['HTTPS'])]);
-session_start();
-
 $ROOT = dirname(__DIR__, 2);              // public_html
+/* stay logged in for 30 days on this device */
+$LIFE = 60 * 60 * 24 * 30;
+$https = !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https' || ($_SERVER['SERVER_PORT'] ?? '') == 443;
+$SESS = dirname($ROOT) . '/lk_sessions';
+if (!is_dir($SESS)) @mkdir($SESS, 0700, true);
+if (!is_dir($SESS) || !is_writable($SESS)) {
+  $SESS = $ROOT . '/data/sessions';
+  if (!is_dir($SESS)) @mkdir($SESS, 0700, true);
+  if (!file_exists($SESS . '/.htaccess')) @file_put_contents($SESS . '/.htaccess', "Require all denied\n");
+}
+if (is_writable($SESS)) session_save_path($SESS);
+ini_set('session.gc_maxlifetime', (string)$LIFE);
+ini_set('session.use_strict_mode', '1');
+$CK = ['lifetime' => $LIFE, 'path' => '/', 'httponly' => true, 'samesite' => 'Lax', 'secure' => $https];
+session_name('lkadmin');
+session_set_cookie_params($CK);
+session_start();
+if (!empty($_SESSION['ok'])) setcookie(session_name(), session_id(), ['expires' => time() + $LIFE] + array_diff_key($CK, ['lifetime' => 1]));
 $DATA = $ROOT . '/data';
 $UPL  = $ROOT . '/uploads';
 $FILE = $DATA . '/products.json';
@@ -63,7 +77,7 @@ if (!$hash) {
 }
 
 /* ---------- login / logout ---------- */
-if ($action === 'logout') { session_destroy(); go(); }
+if ($action === 'logout') { $_SESSION = []; session_destroy(); setcookie('lkadmin', '', ['expires' => time() - 3600] + array_diff_key($CK, ['lifetime' => 1])); go(); }
 if (!$authed) {
   $err = '';
   if ($_SERVER['REQUEST_METHOD'] === 'POST') {
