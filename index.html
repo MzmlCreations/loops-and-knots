@@ -350,7 +350,7 @@ footer .s{font:400 30px/1 Allura,cursive;color:var(--wine)}
 <script>
 {
 const PHONE='923073620815';
-const products=[
+let products=[
  {id:'k1',n:'Maroon Rose Gajra',d:'Pair of maroon puff-stitch gajray with hanging rose bud ties.',p:800,c:'#8e1b2c',cat:'Gajra',img:'maroon-gajra.jpg',b:'Bestseller'},
  {id:'k2',n:'Baby Gajra',d:'Maroon rose and white bud gajra with soft tie strings.',p:800,c:'#9b1b30',cat:'Gajra',img:'baby-gajra.jpg'},
  {id:'k3',n:'White Bubble Gajra',d:'Pure white bubble gajra with dangling flower buds, lovely for mehndi.',p:800,c:'#efe8dc',cat:'Gajra',img:'white-gajra.jpg',b:'New'},
@@ -555,7 +555,19 @@ if(!still){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(
  $('.hero').addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(!tk){tk=true;requestAnimationFrame(par)}})}
 addEventListener('scroll',()=>$('#nav').classList.toggle('sc',scrollY>10),{passive:true});
 
-chips();grid();bag();observe();
+function boot(){
+ for(const id in cart)if(!products.find(p=>p.id===id))delete cart[id];
+ wish=wish.filter(id=>products.find(p=>p.id===id));
+ $('#cats').innerHTML=cats.map(([c,img])=>`<button class="cat" data-c="${c}"><img src="${img}" alt="" loading="lazy"><span>${c}<small>${products.filter(p=>p.cat===c).length} pieces</small></span></button>`).join('');
+ chips();grid();bag();observe();
+}
+boot();
+fetch('data/products.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{
+ if(!Array.isArray(d)||!d.length)return;
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ products=d.filter(p=>!p.h).map(p=>({...p,n:esc(p.n),d:esc(p.d),cat:esc(p.cat),b:p.b?esc(p.b):'',id:esc(p.id),img:p.img?esc(p.img):'',p:+p.p||0,c:/^#[0-9a-f]{3,6}$/i.test(p.c||'')?p.c:'#c76b7e'}));
+ boot();
+}).catch(()=>{});
 }
 </script>
 </body>

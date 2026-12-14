@@ -1,0 +1,582 @@
+[
+ {
+  "id": "k1",
+  "n": "Maroon Rose Gajra",
+  "d": "Pair of maroon puff-stitch gajray with hanging rose bud ties.",
+  "p": 800,
+  "c": "#8e1b2c",
+  "cat": "Gajra",
+  "img": "maroon-gajra.jpg",
+  "b": "Bestseller"
+ },
+ {
+  "id": "k2",
+  "n": "Baby Gajra",
+  "d": "Maroon rose and white bud gajra with soft tie strings.",
+  "p": 800,
+  "c": "#9b1b30",
+  "cat": "Gajra",
+  "img": "baby-gajra.jpg"
+ },
+ {
+  "id": "k3",
+  "n": "White Bubble Gajra",
+  "d": "Pure white bubble gajra with dangling flower buds, lovely for mehndi.",
+  "p": 800,
+  "c": "#efe8dc",
+  "cat": "Gajra",
+  "img": "white-gajra.jpg",
+  "b": "New"
+ },
+ {
+  "id": "k4",
+  "n": "Cherry Bucket Hat",
+  "d": "Cream bucket hat with red cherries and a ruffled red brim.",
+  "p": 800,
+  "c": "#c0182c",
+  "cat": "Hats",
+  "img": "cherry-bucket-hat.jpg"
+ },
+ {
+  "id": "k5",
+  "n": "Strawberry Bucket Hat",
+  "d": "Soft cream bucket hat with a little strawberry patch.",
+  "p": 800,
+  "c": "#e8d9b5",
+  "cat": "Hats",
+  "img": "strawberry-bucket-hat.jpg"
+ },
+ {
+  "id": "k6",
+  "n": "Navy Bow Tote Bag",
+  "d": "Navy shoulder tote with a white bow charm.",
+  "p": 1200,
+  "c": "#1e2a4a",
+  "cat": "Bags",
+  "img": "navy-bow-tote.jpg"
+ },
+ {
+  "id": "k7",
+  "n": "Mini Bow Tote Bag",
+  "d": "Small tote with a bow, in pink, cream, grey or maroon.",
+  "p": 1200,
+  "c": "#d9a8a8",
+  "cat": "Bags",
+  "img": "mini-bow-totes.jpg"
+ },
+ {
+  "id": "k8",
+  "n": "Brown Daisy Shoulder Bag",
+  "d": "Chocolate brown shoulder bag with a white daisy.",
+  "p": 1200,
+  "c": "#5a3a2a",
+  "cat": "Bags",
+  "img": "brown-daisy-bag.jpg"
+ },
+ {
+  "id": "k9",
+  "n": "Tie-back Hairband",
+  "d": "Strawberry, cherry or heart tie-back hairband in many colours.",
+  "p": 300,
+  "c": "#b3172e",
+  "cat": "Hair",
+  "img": "tie-back-hairbands.jpg"
+ },
+ {
+  "id": "k10",
+  "n": "Tulip Hairband",
+  "d": "Cream hairband with a row of pink tulip buds.",
+  "p": 300,
+  "c": "#e8b7c2",
+  "cat": "Hair",
+  "img": "tulip-hairband.jpg"
+ },
+ {
+  "id": "k11",
+  "n": "Bow Hairband",
+  "d": "Soft cream or pink hairband with a sweet bow.",
+  "p": 300,
+  "c": "#f2c9d2",
+  "cat": "Hair",
+  "img": "bow-hairband.jpg"
+ },
+ {
+  "id": "k12",
+  "n": "Heart Ruffle Hairband",
+  "d": "White hairband with tiny red hearts and a ruffled maroon edge.",
+  "p": 400,
+  "c": "#8e1b2c",
+  "cat": "Hair",
+  "img": "heart-hairband.jpg"
+ },
+ {
+  "id": "k13",
+  "n": "Flower Hair Ties",
+  "d": "Daisy and sunflower hair ties in many colours.",
+  "p": 150,
+  "c": "#f5b82e",
+  "cat": "Hair",
+  "img": "flower-hair-ties.jpg"
+ },
+ {
+  "id": "k14",
+  "n": "Lily of the Valley Bag Charm",
+  "d": "White bell flowers with green leaves for your bag.",
+  "p": 300,
+  "c": "#9db88a",
+  "cat": "Charms",
+  "img": "lily-bag-charm.jpg"
+ },
+ {
+  "id": "k15",
+  "n": "Swiss Roll Keychain",
+  "d": "Cute swirl cake keychain in caramel, lilac, blue or pink.",
+  "p": 300,
+  "c": "#c9a3e0",
+  "cat": "Charms",
+  "img": "swiss-roll-keychain.jpg"
+ },
+ {
+  "id": "k16",
+  "n": "Strawberry Bag Charm",
+  "d": "Red strawberry with a tiny daisy on a ring.",
+  "p": 300,
+  "c": "#e0323f",
+  "cat": "Charms",
+  "img": "strawberry-charm.jpg"
+ },
+ {
+  "id": "k17",
+  "n": "Cherry Charm",
+  "d": "Twin red cherries with a green leaf.",
+  "p": 200,
+  "c": "#c0182c",
+  "cat": "Charms",
+  "img": "cherry-charm.jpg"
+ },
+ {
+  "id": "k18",
+  "n": "Bow Charm",
+  "d": "Maroon crochet bow charm on a loop.",
+  "p": 150,
+  "c": "#7a1f33",
+  "cat": "Charms",
+  "img": "bow-charm.jpg"
+ },
+ {
+  "id": "k19",
+  "n": "Baby Booties (Blue)",
+  "d": "Soft baby blue booties with a tie bow.",
+  "p": 300,
+  "c": "#9cc3e6",
+  "cat": "Baby",
+  "img": "baby-booties-blue.jpg"
+ },
+ {
+  "id": "k20",
+  "n": "Baby Booties (White)",
+  "d": "White booties with a pink ribbon tie.",
+  "p": 300,
+  "c": "#f2e9e4",
+  "cat": "Baby",
+  "img": "baby-booties-white.jpg"
+ },
+ {
+  "id": "k21",
+  "n": "Baby Bow Shoes",
+  "d": "White and blue baby shoes with big blue bows.",
+  "p": 400,
+  "c": "#3a6fc4",
+  "cat": "Baby",
+  "img": "baby-bow-shoes.jpg"
+ },
+ {
+  "id": "k22",
+  "n": "Baby Cap & Shoes Set",
+  "d": "Hot pink cap and matching shoes with white flowers.",
+  "p": 600,
+  "c": "#d6186a",
+  "cat": "Baby",
+  "img": "baby-cap-shoes.jpg"
+ },
+ {
+  "id": "r1",
+  "n": "Rose Bud Scrunchie",
+  "d": "Deep red puff-stitch scrunchie with hanging rose bud ties.",
+  "p": 650,
+  "c": "#9b1b30",
+  "cat": "Scrunchies",
+  "img": "rose-bud-scrunchie.jpg",
+  "b": "Bestseller"
+ },
+ {
+  "id": "r2",
+  "n": "Rose & Cream Scrunchie",
+  "d": "Maroon and cream bubble scrunchie with rose bud tassels.",
+  "p": 750,
+  "c": "#a3213a",
+  "cat": "Scrunchies",
+  "img": "rose-cream-scrunchie.jpg"
+ },
+ {
+  "id": "r3",
+  "n": "Rose Pearl Bracelet",
+  "d": "Crochet red rose on a pearl bead bracelet.",
+  "p": 850,
+  "c": "#7d1424",
+  "cat": "Jewellery",
+  "img": "rose-pearl-bracelet.jpg",
+  "b": "New"
+ },
+ {
+  "id": "r4",
+  "n": "Sunflower Bag Charm",
+  "d": "Bright sunflower with leaves, ties onto any bag or keys.",
+  "p": 600,
+  "c": "#f2b01e",
+  "cat": "Charms",
+  "img": "sunflower-charm.jpg"
+ },
+ {
+  "id": "r9",
+  "n": "Pink Tulip Bouquet",
+  "d": "Five forever tulips in pink shades, tied with a satin ribbon.",
+  "p": 2500,
+  "c": "#e88a9e",
+  "cat": "Bouquets",
+  "img": "tulip-bouquet.jpg",
+  "b": "New"
+ },
+ {
+  "id": "r10",
+  "n": "Sunflower Mini Bouquet",
+  "d": "Single sunflower wrapped in kraft paper with a \"You are my sunshine\" tag.",
+  "p": 900,
+  "c": "#f2b01e",
+  "cat": "Bouquets",
+  "img": "sunflower-bouquet.jpg"
+ },
+ {
+  "id": "r11",
+  "n": "Tulip Envelope Keychain",
+  "d": "Cream envelope with red tulips and a pink bow on a gold keyring.",
+  "p": 700,
+  "c": "#9b1b30",
+  "cat": "Charms",
+  "img": "tulip-envelope-keychain.jpg"
+ },
+ {
+  "id": "r12",
+  "n": "White Tulip Bouquet",
+  "d": "White tulips with blue forget-me-nots, wrapped in sage paper with a cream satin ribbon.",
+  "p": 2800,
+  "c": "#9db88a",
+  "cat": "Bouquets",
+  "img": "white-tulip-bouquet.jpg",
+  "b": "New"
+ },
+ {
+  "id": "r8",
+  "n": "Baby Bow Sandals & Headband",
+  "d": "Soft peach sandals and matching headband with maroon bows.",
+  "p": 1800,
+  "c": "#f2c9a0",
+  "cat": "Baby",
+  "img": "baby-bow-set.jpg",
+  "b": "Gift pick"
+ },
+ {
+  "id": "d1",
+  "n": "Red Rose Bouquet",
+  "d": "Five forever red roses with leaves, wrapped in kraft paper.",
+  "p": 2800,
+  "c": "#b3172e",
+  "cat": "Bouquets",
+  "a": [
+   "bouquet",
+   "#b3172e",
+   "rose"
+  ]
+ },
+ {
+  "id": "d2",
+  "n": "Sunflower Trio Bouquet",
+  "d": "Three bright sunflowers tied with a pink ribbon.",
+  "p": 2200,
+  "c": "#f2b01e",
+  "cat": "Bouquets",
+  "a": [
+   "bouquet",
+   "#f5b82e",
+   "sun"
+  ]
+ },
+ {
+  "id": "d3",
+  "n": "Lavender Tulip Bouquet",
+  "d": "Five lilac tulips, a calm and pretty gift.",
+  "p": 2500,
+  "c": "#a98bd1",
+  "cat": "Bouquets",
+  "a": [
+   "bouquet",
+   "#a98bd1",
+   "tulip"
+  ]
+ },
+ {
+  "id": "d4",
+  "n": "Daisy Bouquet",
+  "d": "White daisies with sunny centres.",
+  "p": 1800,
+  "c": "#f5c842",
+  "cat": "Bouquets",
+  "a": [
+   "bouquet",
+   "#f5c842",
+   "daisy"
+  ]
+ },
+ {
+  "id": "d5",
+  "n": "Single Red Rose",
+  "d": "One forever rose stem, perfect for a small surprise.",
+  "p": 500,
+  "c": "#b3172e",
+  "cat": "Bouquets",
+  "a": [
+   "rose",
+   "#b3172e"
+  ]
+ },
+ {
+  "id": "d6",
+  "n": "Single Pink Tulip",
+  "d": "One soft pink tulip on a long stem.",
+  "p": 550,
+  "c": "#ef8fa6",
+  "cat": "Bouquets",
+  "a": [
+   "tulip",
+   "#ef8fa6"
+  ]
+ },
+ {
+  "id": "d7",
+  "n": "Single Sunflower Stem",
+  "d": "A single sunflower with two leaves.",
+  "p": 600,
+  "c": "#f2b01e",
+  "cat": "Bouquets",
+  "a": [
+   "sun"
+  ]
+ },
+ {
+  "id": "d10",
+  "n": "Heart Keychain",
+  "d": "Puffy crochet heart, sweet for couples.",
+  "p": 400,
+  "c": "#e5156b",
+  "cat": "Charms",
+  "a": [
+   "heart",
+   "#e5156b"
+  ],
+  "k": 1
+ },
+ {
+  "id": "d11",
+  "n": "Mushroom Keychain",
+  "d": "Red spotted mushroom with a tiny face.",
+  "p": 500,
+  "c": "#d6303c",
+  "cat": "Charms",
+  "a": [
+   "mushroom"
+  ],
+  "k": 1
+ },
+ {
+  "id": "d12",
+  "n": "Daisy Keychain",
+  "d": "White daisy charm for keys or bags.",
+  "p": 400,
+  "c": "#f5c842",
+  "cat": "Charms",
+  "a": [
+   "daisy",
+   "#f5c842"
+  ],
+  "k": 1
+ },
+ {
+  "id": "d13",
+  "n": "Teddy Face Keychain",
+  "d": "Little brown bear face on a gold ring.",
+  "p": 600,
+  "c": "#a8724a",
+  "cat": "Charms",
+  "a": [
+   "bear",
+   "#a8724a"
+  ],
+  "k": 1
+ },
+ {
+  "id": "d14",
+  "n": "Rose Bag Charm",
+  "d": "Deep red rose with a leaf to hang on your bag.",
+  "p": 650,
+  "c": "#9b1b30",
+  "cat": "Charms",
+  "a": [
+   "rose",
+   "#9b1b30"
+  ],
+  "k": 1
+ },
+ {
+  "id": "d15",
+  "n": "Bunny Amigurumi",
+  "d": "Soft white bunny plush with pink cheeks, 25 cm.",
+  "p": 2200,
+  "c": "#f3e9e4",
+  "cat": "Toys",
+  "a": [
+   "bunny",
+   "#f3e9e4"
+  ]
+ },
+ {
+  "id": "d16",
+  "n": "Teddy Bear",
+  "d": "Classic brown teddy, 30 cm, safe for kids.",
+  "p": 2600,
+  "c": "#a8724a",
+  "cat": "Toys",
+  "a": [
+   "bear",
+   "#a8724a"
+  ]
+ },
+ {
+  "id": "d17",
+  "n": "Strawberry Plush",
+  "d": "Huggable strawberry cushion toy.",
+  "p": 1200,
+  "c": "#e0323f",
+  "cat": "Toys",
+  "a": [
+   "strawberry"
+  ]
+ },
+ {
+  "id": "d18",
+  "n": "Mushroom Plush",
+  "d": "Cute red mushroom plush with a smiley face.",
+  "p": 1300,
+  "c": "#d6303c",
+  "cat": "Toys",
+  "a": [
+   "mushroom"
+  ]
+ },
+ {
+  "id": "d19",
+  "n": "Pastel Bubble Scrunchie",
+  "d": "Lilac and pink puff-stitch scrunchie.",
+  "p": 550,
+  "c": "#c9a3e0",
+  "cat": "Scrunchies",
+  "a": [
+   "scrunchie",
+   "#c9a3e0"
+  ]
+ },
+ {
+  "id": "d20",
+  "n": "Black Classic Scrunchie",
+  "d": "Soft everyday scrunchie in black.",
+  "p": 500,
+  "c": "#3a3238",
+  "cat": "Scrunchies",
+  "a": [
+   "scrunchie",
+   "#4a4048"
+  ]
+ },
+ {
+  "id": "d21",
+  "n": "Sage Green Scrunchie",
+  "d": "Earthy sage puff scrunchie.",
+  "p": 550,
+  "c": "#9db88a",
+  "cat": "Scrunchies",
+  "a": [
+   "scrunchie",
+   "#9db88a"
+  ]
+ },
+ {
+  "id": "d22",
+  "n": "Daisy Headband",
+  "d": "Cream tie-back headband with a row of yellow bobbles.",
+  "p": 1100,
+  "c": "#f5c842",
+  "cat": "Hair",
+  "a": [
+   "headband",
+   "#f5c842"
+  ]
+ },
+ {
+  "id": "d23",
+  "n": "Pink Bobble Headband",
+  "d": "Soft pink headband with bobble flowers.",
+  "p": 1100,
+  "c": "#ef8fa6",
+  "cat": "Hair",
+  "a": [
+   "headband",
+   "#ef8fa6",
+   "#fde4ea"
+  ]
+ },
+ {
+  "id": "d24",
+  "n": "Bow Hair Clip",
+  "d": "Big crochet bow on a metal clip.",
+  "p": 350,
+  "c": "#e5156b",
+  "cat": "Hair",
+  "a": [
+   "bow",
+   "#e5156b"
+  ]
+ },
+ {
+  "id": "d25",
+  "n": "Black Bow Clip",
+  "d": "Classic black crochet bow clip.",
+  "p": 350,
+  "c": "#3a3238",
+  "cat": "Hair",
+  "a": [
+   "bow",
+   "#4a4048"
+  ]
+ },
+ {
+  "id": "d28",
+  "n": "Flower Coaster Set (4)",
+  "d": "Four scalloped flower coasters for tea and coffee.",
+  "p": 1200,
+  "c": "#ef8fa6",
+  "cat": "Home",
+  "a": [
+   "coaster",
+   "#ef8fa6"
+  ]
+ }
+]
